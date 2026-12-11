@@ -170,30 +170,6 @@ Este apartado está creciendo. Por ahora reúne la parte ofensiva de laboratorio
 
 </details>
 
-## 🎮 Reto: ¿qué harías tú?
-
-🚨 **Alerta:** un servidor de la DMZ abre una sesión SSH hacia un equipo de la red interna. Elige una opción:
-
-<details>
-<summary><b>A)</b> Nada, es tráfico dentro de la empresa</summary>
-
-> ❌ Un servidor expuesto no debería iniciar conexiones hacia la red interna. Puede estar comprometido.
-
-</details>
-
-<details>
-<summary><b>B)</b> Bloquear DMZ → LAN, registrar los intentos e investigar el servidor</summary>
-
-> ✅ ¡Correcto! Lo practiqué en mi [laboratorio de DMZ comprometida](https://github.com/emelycarolinacarrascotorres-collab/Lab-fortigate-dmz).
-
-</details>
-
-<details>
-<summary><b>C)</b> Apagar el firewall para revisar qué pasa</summary>
-
-> ❌ Eso quita la protección justo cuando más se necesita.
-
-</details>
 
 <p align="center">
   <img src="assets/footer.svg" width="100%" alt="let's build something secure" />
