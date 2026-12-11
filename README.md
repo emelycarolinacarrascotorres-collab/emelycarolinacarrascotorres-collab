@@ -137,6 +137,7 @@ Este apartado está creciendo. Por ahora reúne la parte ofensiva de laboratorio
 | [Reconocimiento con Nmap y acceso SSH desde una DMZ](https://github.com/emelycarolinacarrascotorres-collab/Lab-fortigate-dmz) | Política de bloqueo con registro |
 | [SQL Injection contra una web de laboratorio](https://github.com/emelycarolinacarrascotorres-collab/-fortigate-security-lab) | Bloqueo y cuarentena con IPS |
 | [Pentesting Asistido por Inteligencia Artificial](https://github.com/emelycarolinacarrascotorres-collab/Pentesting-Asistido-por-Inteligencia-Artificial.git) |  Reconocimiento y explotación con Strix + Gemini sobre Metasploitable 3 |
+| [nmap-metasploit](https://github.com/emelycarolinacarrascotorres-collab/nmap-metasploit.git) |  nmap-metasploit |
 
 > ⚠️ Todo se ejecuta en entornos propios, aislados y autorizados, con fines académicos.
 
