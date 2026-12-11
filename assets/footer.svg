@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="140" viewBox="0 0 1200 140" role="img" aria-label="let's build something secure">
+<style>.w1{animation:a 10s linear infinite}.w2{animation:b 7s linear infinite}@keyframes a{to{transform:translateX(400px)}}@keyframes b{to{transform:translateX(-300px)}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0a1033"/><stop offset=".55" stop-color="#0f2370"/><stop offset="1" stop-color="#0c5c6b"/></linearGradient>
+<clipPath id="c"><rect width="1200" height="140" rx="16"/></clipPath></defs><g clip-path="url(#c)"><rect width="1200" height="140" fill="url(#g)"/>
+<path class="w1" d="M-400 104 q100.0 -24 200.0 0 t200.0 0 q100.0 -24 200.0 0 t200.0 0 q100.0 -24 200.0 0 t200.0 0 q100.0 -24 200.0 0 t200.0 0 q100.0 -24 200.0 0 t200.0 0 V140 H-400 Z" fill="#2f6fed" opacity=".35"/><path class="w2" d="M-300 118 q75.0 -18 150.0 0 t150.0 0 q75.0 -18 150.0 0 t150.0 0 q75.0 -18 150.0 0 t150.0 0 q75.0 -18 150.0 0 t150.0 0 q75.0 -18 150.0 0 t150.0 0 q75.0 -18 150.0 0 t150.0 0 V140 H-300 Z" fill="#7fffd4" opacity=".22"/>
+<text x="600" y="70" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="22" fill="#e6f1ff" text-anchor="middle">let's build something secure.</text></g>
+</svg>
